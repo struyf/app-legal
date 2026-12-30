@@ -12,7 +12,7 @@
 </head>
 <body>
   <h1>Privacy Policy for Recall Arc</h1>
-  <p class="meta">Developer: Matteo Saturn | Last updated: 2026-12-29</p>
+  <p class="meta">Developer: Matteo Saturn | Last updated: 2026-12-30</p>
 
   <h2>1. Offline-First Design &amp; Zero Developer Servers</h2>
   <p><strong>Recall Arc</strong> is published by <strong>Matteo Saturn</strong> and is designed to work offline on your device. We do not operate custom backend servers, do not require user accounts, and do not collect usage analytics, behavioral tracking, or advertising identifiers. The app contains no advertisements and no third-party tracking SDKs.</p>
@@ -21,13 +21,17 @@
   <p>Recall Arc offers an optional one-time Pro unlock processed exclusively through Google Play Billing. The developer does not collect, receive, or store your payment card or bank details. Google Play processes your purchase history and entitlement status encrypted in transit via HTTPS strictly to complete your purchase, prevent fraud, and allow you to restore your Pro unlock across reinstalls or devices.</p>
   <p>For details on how Google processes platform purchase data or how to manage your data, see our <a href="https://struyf.github.io/app-legal/data-deletion.html">Data Deletion instructions</a> and the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
 
-  <h2>3. Local Storage</h2>
-  <p>All data you create in Recall Arc—together with a local cache of your Pro unlock status so unlocked features work offline—is stored exclusively on your device. If you export data (for example via CSV, PDF, or share sheet), that file is created locally and only shared with the destination you explicitly choose. You can permanently delete all locally stored data at any time by clearing the app's storage in your device settings or uninstalling Recall Arc.</p>
+  <h2>3. Optional Multi-Device Cloud Sync (Bring Your Own Cloud)</h2>
+  <p>Recall Arc works offline-first and optionally lets you synchronize your data across your own devices using your personal <strong>Google Drive</strong> (hidden app data folder, scope <code>drive.appdata</code>), <strong>Microsoft OneDrive</strong> (isolated app folder, scope <code>Files.ReadWrite.AppFolder</code>), a user-configured HTTPS <strong>WebDAV</strong> server, or a local/Storage Access Framework sync file.</p>
+  <p>All sync traffic is encrypted in transit via HTTPS directly between your device and the cloud provider you select. The developer does not operate sync servers and never receives, views, or stores your synced study data or cloud credentials. Authentication tokens and WebDAV credentials are stored locally on your device encrypted with the Android Keystore. You can disconnect cloud sync or revoke access at any time in the app settings or through your Google or Microsoft account settings (see the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer">Microsoft Privacy Statement</a>).</p>
 
-  <h2>4. Children's Privacy</h2>
+  <h2>4. Local Storage</h2>
+  <p>All data you create in Recall Arc—together with a local cache of your Pro unlock status so unlocked features work offline—is stored locally on your device and only synchronized to a cloud provider if you explicitly enable Cloud Sync. If you export data (for example via JSON, CSV, PDF, ICS, or share sheet), that file is created locally and only shared with the destination you explicitly choose. You can permanently delete all locally stored data at any time by clearing the app's storage in your device settings or uninstalling Recall Arc.</p>
+
+  <h2>5. Children's Privacy</h2>
   <p>Recall Arc does not knowingly collect personal information from children under 13 outside standard platform parental controls provided by Google Play.</p>
 
-  <h2>5. Contact</h2>
+  <h2>6. Contact</h2>
   <p>If you have any questions about this Privacy Policy, you can contact Matteo Saturn at <a href="mailto:matteosaturn@gmail.com">matteosaturn@gmail.com</a>.</p>
 </body>
 </html>
